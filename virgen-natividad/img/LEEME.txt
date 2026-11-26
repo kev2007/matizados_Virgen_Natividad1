@@ -1,0 +1,8 @@
+Coloca aquí las fotos de tu local y productos (formato .jpg).
+La web las usa automáticamente, sin tocar código:
+  hero.jpg      portada principal
+  tienda.jpg    tarjeta "Soy cliente"
+  cabina.jpg    tarjeta "Administrador"
+  asesoria.jpg  servicio de asesoría
+  <CODIGO>.jpg  foto de un producto, ej. THI-201.jpg, MAT-001.jpg, BAR-102.jpg
+Si una foto no existe, se usa una foto libre de Wikimedia Commons y, si no hay internet, una ilustración.

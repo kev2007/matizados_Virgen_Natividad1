@@ -1,0 +1,43 @@
+/* =====================================================
+   Sistema de gestión (administrador)
+   Cutty Sark como color de estructura, Tonys Pink / Rob Roy / Mandys Pink como acentos
+   ===================================================== */
+#personal.wide{max-width:none;padding:0}
+.erp{display:grid;grid-template-columns:250px 1fr;min-height:calc(100vh - 66px)}
+.side{background:var(--teal-dd);border-right:1px solid var(--l);padding:16px 12px;display:flex;flex-direction:column;gap:4px;position:sticky;top:66px;height:calc(100vh - 66px);overflow:auto;color:#F7F1EC}
+.sb-h{display:flex;gap:10px;align-items:center;padding:6px 8px 16px}.sb-h b,.sb-h span{color:#F7F1EC}
+.side button{display:flex;gap:12px;align-items:center;text-align:left;background:0;border:0;border-radius:12px;padding:11px 12px;cursor:pointer;color:#CFDDD9;transition:background .2s,color .2s,transform .2s}
+.side button i{font-style:normal;width:22px;text-align:center}
+.side button:hover{background:rgba(255,255,255,.08);color:#fff;transform:translateX(3px)}
+.side button.on{background:rgba(255,255,255,.14);color:#fff;box-shadow:inset 3px 0 0 var(--gold)}
+.side .who,.side .mut{color:#B9CBC7}
+.sb-f{margin-top:auto;display:flex;height:6px;border-radius:9px;overflow:hidden}.sb-f i{flex:1}.sb-f i:nth-child(1){background:#E2928D}.sb-f i:nth-child(2){background:#F4CAAB}.sb-f i:nth-child(3){background:#E6C570}.sb-f i:nth-child(4){background:#6D7172}
+.erp-m{min-width:0;padding:0 24px 40px}
+.tb{display:flex;align-items:center;gap:14px;padding:16px 0;position:sticky;top:66px;z-index:5;background:linear-gradient(var(--bg) 75%,transparent)}
+.tb h2{margin:0 auto 0 0;font-size:22px}#burger{display:none}
+#pane{animation:fade .35s ease}@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-bottom:16px}
+.kpi{position:relative;overflow:hidden;border-top:4px solid var(--k);transition:transform .2s}.kpi:hover{transform:translateY(-3px)}
+.kpi i{position:absolute;right:14px;top:12px;font-style:normal;font-size:24px}.kpi small{color:var(--m)}.kpi b{display:block;font-size:26px;letter-spacing:-.02em;color:var(--teal-dd)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.card h3{margin-bottom:10px;font-size:16px}
+.chart{width:100%;max-height:200px}
+.bar{display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin-bottom:14px}.bar input,.bar select{max-width:230px}
+.fl{display:grid;gap:3px;font-size:11px;color:var(--m)}
+.tw{overflow:auto;border:1px solid var(--l);border-radius:14px;background:#fff;margin-bottom:10px;box-shadow:var(--sh)}
+.tw table{min-width:520px}.tw tr:hover td{background:var(--peach-l)}.tw td,.tw th{padding:11px 12px}.tw th{background:var(--bg)}
+.card .tw{border:0;background:0;box-shadow:none}
+.bd{display:inline-block;padding:2px 10px;border-radius:99px;font-size:11px;background:#ECE6E1;color:#4A5051}
+.bd.ok{background:var(--teal-l);color:var(--teal-dd)}.bd.warn{background:var(--gold-l);color:var(--gold-d)}.bd.bad{background:var(--pink-l);color:var(--pink-d)}.bd.info{background:var(--peach);color:#6A3B1B}
+.okt{color:var(--ok)}.err{color:var(--bad)}
+.sm{padding:5px 10px;font-size:12px;margin:2px}
+.mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:12px}
+.mg label,#dlg2 label{display:grid;gap:4px;font-size:12px;color:var(--m)}
+.crow{display:grid;grid-template-columns:1fr 90px auto;gap:8px;margin-bottom:8px}
+#dlg2{background:#fff;color:var(--t);border:1px solid var(--l);border-radius:18px;padding:24px;width:min(640px,94vw);max-height:90vh;margin:auto}
+#dlg2::backdrop{background:rgba(43,68,64,.55);backdrop-filter:blur(3px)}#dlg2 textarea{background:#fff;border:1px solid #D9CABE;border-radius:10px;padding:10px}
+.mb{display:flex;justify-content:flex-end;gap:10px;margin-top:14px}
+@media(max-width:900px){
+ .erp{grid-template-columns:1fr}.side{position:fixed;left:-270px;top:66px;width:250px;z-index:30;transition:left .3s}.erp.open .side{left:0}
+ #burger{display:block}.two{grid-template-columns:1fr}.erp-m{padding:0 14px 40px}.top{gap:10px}.brand small{display:none}
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matizados Generales Virgen Natividad</title>
+<meta name="description" content="Pinturas, matizado automotriz, barnices, thinner y masillas en Santiago, Cusco.">
+<meta name="theme-color" content="#4F766F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234F766F'/%3E%3Ctext x='16' y='22' font-size='15' font-weight='800' text-anchor='middle' fill='%23fff' font-family='sans-serif'%3EVN%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css"><link rel="stylesheet" href="css/extras.css"><link rel="stylesheet" href="css/sistema.css"></head>
+<body>
+<!-- Pantalla de entrada: el usuario elige su portal -->
+<div id="splash"><div class="aur"></div><div class="sp-in"><span class="logo big">VN</span>
+<h1>Matizados Generales <span class="pearl">Virgen Natividad</span></h1><p class="lead">Pinturas, matizado automotriz e inventario · Santiago, Cusco. ¿Cómo quieres ingresar?</p>
+<div class="sp-cards"><button class="sp-c" data-go="cliente"><span class="im" id="spA"></span><b>Soy cliente</b><span>Catálogo, matizados, pedidos y asistente automático</span><i>Ingresar →</i></button>
+<button class="sp-c" data-go="personal"><span class="im" id="spB"></span><b>Administrador / personal</b><span>Ventas, inventario, clientes y toda la base de datos</span><i>Ingresar →</i></button></div>
+<p class="mono mut" id="spDb"></p></div></div>
+<header class="top"><div class="brand"><span class="logo">VN</span><div><b>Virgen Natividad</b><small>Matizados Generales · Santiago, Cusco</small></div></div>
+<nav><button data-view="cliente" class="on">Portal cliente</button><button data-view="personal">Acceso personal</button></nav>
+<button id="cartBtn" class="cart">Carrito <span id="cartN">0</span></button></header>
+
+<main id="cliente" class="view on">
+<section class="hero"><div><p class="tag">Igualación exacta de color · fórmulas reproducibles</p>
+<h1>Tu color, <span class="pearl">idéntico</span> cada vez.</h1>
+<p class="lead">Elige un tono, pide tu matizado y guardamos la fórmula en tu historial para repetirlo sin errores.</p>
+<div class="sw" id="sw"></div>
+<p class="mono" id="swInfo"></p><button class="btn" id="swPedir">Pedir este matizado</button></div>
+<div class="herofoto"><div class="ph" id="heroImg"></div><span class="badge">Matizado computarizado</span><div class="chipc"><i></i><div><b id="chipN">Violeta Candy</b><small id="chipC">KIA-V44</small></div></div></div></section>
+
+<div class="ticker"><div>PINTURAS ◆ THINNER ◆ BARNICES ◆ LACAS ◆ MASILLAS ◆ CATALIZADORES ◆ MATIZADO AUTOMOTRIZ ◆ PINTURAS ◆ THINNER ◆ BARNICES ◆ LACAS ◆ MASILLAS ◆ CATALIZADORES ◆ MATIZADO AUTOMOTRIZ ◆</div></div>
+<section class="stats" id="stats"></section>
+<section class="blk"><h2>Biblioteca de colores</h2><p class="mut" style="margin-bottom:14px">Toca un tono para pedir su matizado.</p><div class="chips" id="chips"></div></section>
+<section class="blk"><div class="bar"><h2>Catálogo y precios</h2>
+<input id="q" placeholder="Buscar: thinner, masilla, barniz…"><select id="cat"></select><span class="live" id="live">● Base de datos</span></div>
+<div class="grid" id="cat-grid"></div></section>
+
+<section class="blk" id="matizado"><h2>Solicitar servicio de color</h2>
+<form id="fMat" class="card form"><input name="doc" placeholder="DNI / RUC" required><input name="nombre" placeholder="Nombre o razón social" required><input name="tel" placeholder="Teléfono" required>
+<input name="codigo" placeholder="Código de color (ej. TOY-040)" required><input name="marca" placeholder="Marca / modelo del vehículo">
+<input name="galones" type="number" step=".25" min=".25" value=".25" title="Galones" aria-label="Galones"><input name="formula" placeholder="Fórmula o descripción (opcional)">
+<button class="btn">Enviar solicitud</button></form>
+<div class="card" id="miHist"><h3>Mis fórmulas guardadas</h3><div id="histList" class="mut">Consulta con tu DNI al enviar una solicitud.</div></div></section>
+<section class="blk"><h2>Nuestros servicios</h2><div class="grid svc" id="svc"></div></section>
+<section class="blk"><h2>Así pedimos tu color</h2><ol class="steps"><li><b>Eliges</b><span>Código de color, muestra o fórmula anterior.</span></li><li><b>Registramos</b><span>Tu fórmula queda guardada en tu historial.</span></li><li><b>Preparamos</b><span>Mezcla exacta; los insumos se descuentan del stock.</span></li><li><b>Recibes</b><span>Producto listo y comprobante con IGV.</span></li></ol></section>
+<section class="blk ctc card"><div><h2>Visítanos</h2><p class="mut">Santiago, Cusco · Lunes a sábado, 8:00 a 19:00</p><p class="mut">Talleres, pintores y particulares: atención personalizada y asesoría técnica.</p><a class="btn" href="mailto:contacto@virgennatividad.pe">Escríbenos</a></div><svg viewBox="0 0 220 120" class="mapa" role="img" aria-label="Ubicación en Santiago, Cusco"><rect width="220" height="120" rx="14" fill="#F4CAAB"/><path d="M0 80C60 60 90 100 150 70S200 40 220 50" stroke="#fff" stroke-width="9" fill="none"/><path d="M40 0c10 40 0 80 20 120M130 0c-10 50 20 70 10 120" stroke="#fff" stroke-width="6" fill="none"/><rect x="150" y="14" width="50" height="30" rx="6" fill="#4F766F" opacity=".35"/><rect x="14" y="88" width="44" height="22" rx="6" fill="#E6C570" opacity=".6"/><circle cx="118" cy="66" r="16" fill="#E2928D" opacity=".35"/><circle cx="118" cy="66" r="8" fill="#B9615B"/><circle cx="118" cy="66" r="3" fill="#fff"/></svg></section>
+</main>
+
+<main id="personal" class="view">
+<section id="login" class="login card"><h2>Acceso del personal</h2><p class="mut">Propietario o personal de apoyo</p>
+<form id="fLogin"><input name="u" placeholder="Usuario" required><input name="p" type="password" placeholder="Contraseña" required><button class="btn">Ingresar</button></form>
+<p class="mono mut">Demo: Wenceslao / 10020147 · apoyo / apoyo123 · matizador / matiz123</p><p id="lerr" class="err"></p></section>
+<section id="app" class="erp" hidden><aside id="side" class="side"></aside><div class="erp-m"><header class="tb"><button class="ghost" id="burger" aria-label="Menú">☰</button><h2 id="ttl"></h2><span id="usr" class="mono mut"></span><button class="ghost" id="salir">Salir</button></header><div id="pane"></div></div></section>
+</main>
+
+<footer><div class="cols">
+<div><h4>Atención al cliente</h4><a data-i="devol">Política de devolución y reembolso</a><a data-i="prop">Política de propiedad intelectual</a><a data-i="envio">Información de envío</a><a data-i="report">Reportar actividad sospechosa</a></div>
+<div><h4>Acerca de</h4><a data-i="acerca">Acerca de Virgen Natividad</a><a data-i="mision">Misión y visión</a><a data-i="contacto">Contáctanos</a><a data-i="carreras">Carreras profesionales</a></div>
+<div><h4>Ayuda</h4><a data-i="faq">Centro de ayuda y preguntas frecuentes</a><a data-i="seg">Centro de seguridad</a><a data-i="compra">Protección de compras</a><a data-i="socio">Asóciate con nosotros</a></div>
+</div><p class="mono mut">© 2026 Matizados Generales Virgen Natividad · Universidad Continental · IGV 18 %</p><p class="credito">Fotografías: Wikimedia Commons (licencias libres). Puedes reemplazarlas por fotos de tu local en la carpeta <b>img/</b>.</p></footer>
+
+<dialog id="dlg2"></dialog>
+<dialog id="dlg"><h3 id="dT"></h3><div id="dB"></div><button class="btn" onclick="dlg.close()">Cerrar</button></dialog>
+<aside id="cartPanel" class="cartp"><h3>Tu pedido</h3><div id="cartList"></div><div id="cartTot"></div>
+<input id="cDoc" placeholder="DNI / RUC para comprobante"><button class="btn" id="cartGo">Confirmar pedido</button><button class="ghost" id="cartX">Cerrar</button></aside>
+<button id="chatBtn" class="chatb" aria-label="Abrir asistente">💬</button>
+<div id="chat" class="chat"><div class="chh">Asistente Virgen Natividad<button id="chatX" aria-label="Cerrar">×</button></div><div id="chm"></div><div id="chs"></div><form id="chf"><input placeholder="Escribe tu consulta…"><button>➤</button></form></div>
+<div id="toast" class="toast"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script><script src="js/utils.js"></script><script src="js/imagenes.js"></script><script src="js/datos.js"></script><script src="js/api.js"></script><script src="js/cliente.js"></script><script src="js/portal.js"></script><script src="js/ui.js"></script><script src="js/chatbot.js"></script><script src="js/nucleo.js"></script><script src="js/documentos.js"></script><script src="js/modulos.js"></script><script src="js/main.js"></script></body></html>
